@@ -1,0 +1,4 @@
+{
+  "note": "Play Console and GameAnalytics numbers per day, shown by cpi/index.html. play_installs: Play Console new users acquired; dau: GameAnalytics DAU; playtime_min: playtime per DAU in minutes; d1_pct, d7_pct: retention in percent by install day.",
+  "days": {}
+}
